@@ -18,7 +18,7 @@ body {
 }
 
 .card {
-  background-color: #222;
+  background-color: #0a4e5f;
   border-radius: 12px;
   padding: 15px;
   transition: transform 0.3s ease;
@@ -82,15 +82,30 @@ body {
 
 /* Cards */
 .card {
-  background-color: #222;
-  border-radius: 12px;
+  background: linear-gradient(135deg, #00c9a7, #00b4d8);
+  border-radius: 15px;
   padding: 15px;
-  transition: transform 0.3s ease;
+  transition: all 0.3s ease;
   font-family: 'Poppins', sans-serif;
+  color: white;
+}
+
+.card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 25px rgba(0, 201, 167, 0.8);
 }
 
 .card h3 {
   margin-top: 10px;
   font-weight: 600;
   letter-spacing: 1px;
+}
+
+.titulo-normal {
+  font-family: 'Cinzel', serif;
+  font-size: 42px;
+  letter-spacing: 2px;
+  background: linear-gradient(90deg, #ffffff, #8a2be2);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
 }
