@@ -96,9 +96,14 @@ body {
 }
 
 .card h3 {
-  margin-top: 10px;
-  font-weight: 600;
-  letter-spacing: 1px;
+  font-family: 'Creepster', cursive;
+  font-size: 24px;
+  letter-spacing: 3px;
+  color: #000;
+  text-transform: uppercase;
+  text-shadow: 
+    2px 2px 0 #00c9a7,
+    4px 4px 8px rgba(0, 0, 0, 0.6);
 }
 
 .titulo-normal {
