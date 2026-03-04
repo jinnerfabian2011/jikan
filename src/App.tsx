@@ -39,26 +39,30 @@ function App() {
   }, []);
 
   return (
-    <div className="container">
-      <h1>Personajes de Anime (Jikan API)</h1>
-
-      {loading ? (
-        <p>Cargando personajes...</p>
-      ) : (
-        <div className="card-container">
-          {characters.map((character) => (
-            <div className="card" key={character.mal_id}>
-              <img
-                src={character.images.jpg.image_url}
-                alt={character.name}
-              />
-              <h3>{character.name}</h3>
-            </div>
-          ))}
-        </div>
-      )}
+  <div className="container">
+    
+    <div className="header">
+      <h1 className="titulo-normal">Personajes (Jikan)</h1>
+      <h1 className="titulo-gotico">JiNeR FaBiaN VaSqUeZ</h1>
     </div>
-  );
+
+    {loading ? (
+      <p>Cargando personajes...</p>
+    ) : (
+      <div className="card-container">
+        {characters.map((character) => (
+          <div className="card" key={character.mal_id}>
+            <img
+              src={character.images.jpg.image_url}
+              alt={character.name}
+            />
+            <h3>{character.name}</h3>
+          </div>
+        ))}
+      </div>
+    )}
+  </div>
+);
 }
 
 export default App;
